@@ -1,0 +1,65 @@
+# Eigene Wörter, die Whisper richtig schreiben soll: ein Wort oder Name pro Zeile.
+# Zeilen mit # werden ignoriert. Whisper liest nur ca. 650 Zeichen: die UNTERSTEN Zeilen haben Vorrang.
+# Neu gelernte Wörter hängt FnDiktat automatisch unten an.
+# --- Trading ---
+Nasdaq
+NQ
+MNQ
+ES
+XAUUSD
+FTMO
+Prop Firm
+FX Replay
+TradingView
+Pine Script
+MetaTrader
+MT5
+Backtest
+In-Sample
+Out-of-Sample
+Profit Factor
+Winrate
+Drawdown
+Risk-Reward
+Stop-Loss
+Take-Profit
+Long
+Short
+Breakout
+Pullback
+Liquidity Sweep
+Fair Value Gap
+Order Block
+Orderflow
+Orderbuch
+Volume Profile
+POC
+VWAP
+RSI
+MFI
+EMA
+ATR
+Fibonacci
+Gannbox
+GEX
+VIX
+CPI
+NFP
+FOMC
+Asia Session
+New York Open
+Pre-Market
+Futures
+Scalping
+Leg
+Level
+Docht
+Ticks
+Spread
+# --- Namen und Tools ---
+Cristiano
+nq-lab
+Codex
+Claude
+Claude Code
+Pouya

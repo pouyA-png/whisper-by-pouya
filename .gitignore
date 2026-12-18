@@ -1,0 +1,6 @@
+.DS_Store
+.venv/
+models/
+*.wav
+.keychain-pass
+korrekturen.txt
